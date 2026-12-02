@@ -57,6 +57,10 @@
     return;
   }
 
+  // Robes retirées (« hidden: true » dans le JSON) : jamais affichées
+  const visible = c => { if (c?.dresses) c.dresses = c.dresses.filter(d => !d.hidden); return c; };
+  visible(col);
+
   if (!col) {
     console.warn('[collection-page] Collection inconnue :', slug);
     window._pageReady?.();
@@ -198,7 +202,7 @@
     )
   ).then(results => {
     const colMap = { [slug]: col };
-    otherSlugs.forEach((s, i) => { if (results[i]) colMap[s] = results[i]; });
+    otherSlugs.forEach((s, i) => { if (results[i]) colMap[s] = visible(results[i]); });
 
     const navDropdown = el('nav-dropdown');
     if (navDropdown) {

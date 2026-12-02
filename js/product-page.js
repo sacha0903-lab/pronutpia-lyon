@@ -57,6 +57,15 @@
     return;
   }
 
+  // Robes retirées (« hidden: true » dans le JSON) : jamais affichées.
+  // Un ancien lien vers une robe retirée renvoie vers la page de sa collection.
+  const visible = c => { if (c?.dresses) c.dresses = c.dresses.filter(d => !d.hidden); return c; };
+  if (dressName && col?.dresses?.some(d => d.hidden && String(d.name ?? '').trim().toLowerCase() === dressName)) {
+    location.replace(`${colSlug}.html`);
+    return;
+  }
+  visible(col);
+
   if (!col?.dresses?.length) { window._pageReady?.(); return; }
 
   const byName = dressName
@@ -375,7 +384,7 @@
     )
   ).then(results => {
     const colMap = { [colSlug]: col };
-    otherSlugs.forEach((s, i) => { if (results[i]) colMap[s] = results[i]; });
+    otherSlugs.forEach((s, i) => { if (results[i]) colMap[s] = visible(results[i]); });
 
     const navDropdown = el('nav-dropdown');
     if (navDropdown) {

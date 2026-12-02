@@ -3,7 +3,7 @@
   "slug": "libelle",
   "nav_label": "Libelle",
   "in_footer": true,
-  "meta_description": "6 robes de mariée Libelle disponibles à Pronuptia Lyon. Des créations contemporaines et raffinées pour la mariée moderne.",
+  "meta_description": "4 robes de mariée Libelle disponibles à Pronuptia Lyon. Des créations contemporaines et raffinées pour la mariée moderne.",
   "description": "Libelle signe des robes délicatement structurées, où la légèreté du tulle rencontre la précision de la coupe. Une collection pour la mariée poétique et romantique.",
   "hero_image": "/assets/images/libelle/oasis.jpg",
   "hero_gradient": "",
@@ -34,7 +34,8 @@
       ],
       "description": "Fluide et lumineuse, la robe Ocean incarne une élégance naturelle et envoûtante. Son corsage en tulle rebrodé de dentelle florale dévoile un dos ouvert, orné de délicates appliques qui semblent s'épanouir sur la peau. La jupe en crêpe satiné s'écoule avec grâce jusqu'au sol, révélant une traîne spectaculaire en tulle brodé de motifs floraux. Ce mariage de matières — le crêpe structuré et le tulle aérien — crée un contraste saisissant entre sophistication et légèreté. Ocean est la robe des mariées qui rêvent d'un mariage bohème chic, baigné de lumière méditerranéenne.",
       "placeholder_color": "",
-      "style": "Bohème"
+      "style": "Bohème",
+      "hidden": true
     },
     {
       "name": "Olympia",
@@ -59,7 +60,8 @@
       ],
       "description": "Féerique et romantique, la robe Omi enveloppe la mariée dans un nuage de légèreté enchanteresse. Son corsage en dentelle perlée dessine un décolleté illusion d'une finesse absolue, où fleurs et volutes semblent flotter sur la peau. Les appliques florales se prolongent en cascade sur la jupe volumineuse en tulle, créant un effet de jardin secret en mouvement. Le dos ouvert, orné de dentelle perlée, révèle une silhouette à la fois sensuelle et poétique. Avec sa traîne vaporeuse, Omi est la robe des mariées qui rêvent d'un conte de fées baigné de lumière dorée.",
       "placeholder_color": "",
-      "style": "Princesse"
+      "style": "Princesse",
+      "hidden": true
     },
     {
       "name": "Peace",

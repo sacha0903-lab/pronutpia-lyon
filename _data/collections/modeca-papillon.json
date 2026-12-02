@@ -3,7 +3,7 @@
   "slug": "modeca-papillon",
   "nav_label": "Modeca + Le Papillon",
   "in_footer": true,
-  "meta_description": "16 robes de mariée Modeca et Le Papillon chez Pronuptia Lyon. Une sélection de robes romantiques et féminines pour votre mariage.",
+  "meta_description": "17 robes de mariée Modeca et Le Papillon chez Pronuptia Lyon. Une sélection de robes romantiques et féminines pour votre mariage.",
   "description": "L'alliance de Modeca et Le Papillon réunit deux visions complémentaires de la robe de mariée. Entre modernité structurée et romantisme délicat, cette collection offre le plus large choix de la boutique.",
   "hero_image": "/assets/images/modeca/mavie.jpg",
   "hero_gradient": "",
@@ -151,7 +151,8 @@
       ],
       "description": "Cette robe de mariée MILANKA est confectionnée en mikado luxueux, alliant élégance intemporelle et modernité couture. Sa coupe sirène sublime la silhouette avec raffinement, tandis que son décolleté cœur apporte une touche de féminité délicate. Les manches volumineuses ornées de détails sculpturaux créent un effet spectaculaire et sophistiqué, parfait pour une mariée en quête d'allure et de caractère. Le tombé structuré du mikado offre une tenue impeccable et met en valeur la fluidité de la traîne. À la fois romantique et audacieuse, cette création incarne le chic contemporain et promet une entrée inoubliable le jour du mariage.",
       "placeholder_color": "",
-      "style": "Sirène"
+      "style": "Sirène",
+      "hidden": true
     },
     {
       "name": "Milaya",
@@ -177,7 +178,8 @@
       ],
       "description": "Cette robe de mariée MORWEN en tulle séduit par son allure romantique et intemporelle. Sa coupe princesse, sublimée par une jupe vaporeuse et fluide, apporte une élégance majestueuse tout en légèreté. Le bustier structuré met délicatement la silhouette en valeur, tandis que les broderies florales en dentelle s'épanouissent avec finesse sur le corsage et descendent subtilement sur la jupe. Le dos nu apporte une touche de sensualité raffinée, équilibrée par la douceur du tulle aérien. Avec sa longue traîne délicate et ses détails couture, cette robe incarne un style bohème chic, sophistiqué et résolument féerique.",
       "placeholder_color": "",
-      "style": "Princesse"
+      "style": "Princesse",
+      "hidden": true
     },
     {
       "name": "Moyra",

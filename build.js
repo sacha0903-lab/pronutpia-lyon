@@ -60,11 +60,17 @@ const settings = JSON.parse(
   fs.readFileSync(path.join(DATA_DIR, 'settings.json'), 'utf-8')
 );
 
+// Une robe marquée « hidden: true » dans le JSON reste dans les données
+// mais n'apparaît plus nulle part sur le site (robes retirées de la boutique).
+function loadCollection(file) {
+  const c = JSON.parse(fs.readFileSync(file, 'utf-8'));
+  c.dresses = (c.dresses || []).filter(d => !d.hidden);
+  return c;
+}
+
 const bySlug = {};
 for (const slug of NAV_ORDER) {
-  bySlug[slug] = JSON.parse(
-    fs.readFileSync(path.join(DATA_DIR, 'collections', `${slug}.json`), 'utf-8')
-  );
+  bySlug[slug] = loadCollection(path.join(DATA_DIR, 'collections', `${slug}.json`));
 }
 
 const navCollections    = NAV_ORDER.map(s => bySlug[s]);
@@ -527,7 +533,7 @@ function buildStylePage(sp) {
   // Toutes les collections de _data (y compris celles hors NAV_ORDER, ex. amelie-bella)
   const all = fs.readdirSync(path.join(__dirname, '_data', 'collections'))
     .filter(f => f.endsWith('.json'))
-    .map(f => JSON.parse(fs.readFileSync(path.join(__dirname, '_data', 'collections', f), 'utf-8')))
+    .map(f => loadCollection(path.join(__dirname, '_data', 'collections', f)))
     .sort((a, b) => (NAV_ORDER.indexOf(a.slug) + 1 || 99) - (NAV_ORDER.indexOf(b.slug) + 1 || 99));
   const items = [];
   const seen = new Set(); // une même robe peut figurer dans 2 collections (ex. Modeca courtes / Modeca + Le Papillon)
