@@ -3,7 +3,7 @@
   "slug": "libelle",
   "nav_label": "Libelle",
   "in_footer": true,
-  "meta_description": "4 robes de mariée Libelle disponibles à Pronuptia Lyon. Des créations contemporaines et raffinées pour la mariée moderne.",
+  "meta_description": "3 robes de mariée Libelle disponibles à Pronuptia Lyon. Des créations contemporaines et raffinées pour la mariée moderne.",
   "description": "Libelle signe des robes délicatement structurées, où la légèreté du tulle rencontre la précision de la coupe. Une collection pour la mariée poétique et romantique.",
   "hero_image": "/assets/images/libelle/oasis.jpg",
   "hero_gradient": "",
@@ -72,7 +72,8 @@
       ],
       "description": "",
       "placeholder_color": "",
-      "style": "Bohème"
+      "style": "Bohème",
+      "hidden": true
     },
     {
       "name": "Posie",
